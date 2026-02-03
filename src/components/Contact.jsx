@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Mail, Phone, MapPin, Send, Check } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, Check, Instagram } from 'lucide-react'
 import './Contact.css'
 
 function Contact() {
@@ -92,14 +92,14 @@ function Contact() {
             </div>
           </div>
 
-          <div className="contact-cta">
-            <p>
-              Vous pouvez me <strong>contacter en MP</strong> sur Instagram 
-              ou utiliser le formulaire de contact ci-contre.
-            </p>
-            <p className="contact-share">
-              N'hésitez pas à <strong>partager</strong> mes coordonnées autour de vous !
-            </p>
+          <div className="contact-item">
+            <div className="contact-item-icon">
+              <Instagram size={24} />
+            </div>
+            <div className="contact-item-content">
+              <h4>Instagram</h4>
+              <a href="https://www.instagram.com/daphne_psychomot" target="_blank" rel="noopener noreferrer">@daphne_psychomot</a>
+            </div>
           </div>
         </div>
 

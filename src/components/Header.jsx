@@ -30,8 +30,7 @@ function Header() {
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="header-content">
         <div className="logo">
-          <h1>Daphné Dubois</h1>
-          <p>Psychomotricienne</p>
+          <img src="/logo/Logo.png" alt="Daphné Dubois - Psychomotricienne" className="logo-image" />
         </div>
 
         <nav className={`nav ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
