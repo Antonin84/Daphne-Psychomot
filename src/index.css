@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --pastel-yellow: #FFF9E3;
+  --pastel-pink: #FFE5EC;
+  --pastel-purple: #E5D9F2;
+  --pastel-blue: #D4E7F7;
+  --text-dark: #2C3E50;
+  --text-medium: #5A6C7D;
+  --accent-purple: #B39DDB;
+  --accent-pink: #F8BBD0;
+}

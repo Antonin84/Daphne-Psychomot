@@ -1,0 +1,147 @@
+.about {
+  background: linear-gradient(180deg, white 0%, var(--pastel-yellow) 100%);
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-medium);
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.about-card {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+}
+
+.main-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(229, 217, 242, 0.3) 100%);
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.about-card h3 {
+  font-size: 1.8rem;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+.about-card p {
+  color: var(--text-medium);
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+.about-card strong {
+  color: var(--accent-purple);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.about-grid .card-icon {
+  width: 60px;
+  height: 60px;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--pastel-purple) 100%);
+  padding: 50px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(179, 157, 219, 0.3);
+}
+
+.cta-box h3 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-purple);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
+}
+
+.cta-box p {
+  color: var(--text-dark);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.cta-text {
+  font-size: 1.15rem;
+}
+
+.thank-you {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent-purple);
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .about-card {
+    padding: 30px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-box {
+    padding: 35px 25px;
+  }
+
+  .cta-box h3 {
+    font-size: 1.5rem;
+  }
+
+  .cta-box p {
+    font-size: 1rem;
+  }
+}
